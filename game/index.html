@@ -1,0 +1,20 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Bay GP — sunset harbour kart racing</title>
+<meta name="description" content="Eight karts, three laps, one sunset harbour. An original browser kart racer: drift boosts, star-orb items, boost pads and a minimap.">
+<style>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #241447; }
+  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Bay GP: steer with arrow keys or WASD, Shift drifts, Space uses an item. Three laps against seven rival karts."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>

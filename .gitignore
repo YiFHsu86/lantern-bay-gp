@@ -1,0 +1,9 @@
+out/
+node_modules/
+.DS_Store
+*.log
+transcripts.tar.gz
+makefun-keypair.json
+.env
+.env.*
+!.env.example
