@@ -1,20 +1,62 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lantern Bay GP — sunset harbour kart racing</title>
-<meta name="description" content="Eight karts, three laps, one sunset harbour. An original browser kart racer: drift boosts, star-orb items, boost pads and a minimap.">
-<style>
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #241447; }
-  #game { position: fixed; inset: 0; width: 100%; height: 100%; display: block; touch-action: none; }
-  /* Read aloud, never shown: the status line screen readers announce. */
-  #status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
-</style>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+  <title>Lantern Bay GP — Coastal Kart Racer</title>
+  <style>
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+      user-select: none;
+      -webkit-user-select: none;
+    }
+    html, body {
+      width: 100%;
+      height: 100%;
+      overflow: hidden;
+      background: #08121f;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+    }
+    #stage {
+      position: relative;
+      width: 100vw;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at 50% 35%, #132944 0%, #07101c 100%);
+    }
+    #gameCanvas {
+      display: block;
+      width: min(100vw, calc(100vh * 16 / 9));
+      height: min(100vh, calc(100vw * 9 / 16));
+      max-width: 100vw;
+      max-height: 100vh;
+      background: #0b2239;
+      box-shadow: 0 24px 64px rgba(0, 0, 0, 0.72), 0 0 0 1px rgba(255, 209, 102, 0.14);
+      cursor: crosshair;
+      touch-action: none;
+    }
+  </style>
 </head>
 <body>
-<canvas id="game" aria-label="Lantern Bay GP: steer with arrow keys or WASD, Shift drifts, Space uses an item. Three laps against seven rival karts."></canvas>
-<p id="status" role="status" aria-live="polite"></p>
-<script type="module" src="./src/main.js"></script>
+  <div id="stage">
+    <canvas id="gameCanvas" width="1280" height="720" aria-label="Lantern Bay GP Kart Racer"></canvas>
+  </div>
+
+  <script src="src/utils.js"></script>
+  <script src="src/audio.js"></script>
+  <script src="src/track.js"></script>
+  <script src="src/items.js"></script>
+  <script src="src/kart.js"></script>
+  <script src="src/ai.js"></script>
+  <script src="src/renderer.js"></script>
+  <script src="src/hud.js"></script>
+  <script src="src/game.js"></script>
 </body>
 </html>
