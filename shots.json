@@ -1,6 +1,18 @@
 [
-  { "name": "01-title.jpg", "query": "" },
-  { "name": "02-countdown-grid.jpg", "query": "" },
-  { "name": "03-drift-action.jpg", "query": "" },
-  { "name": "04-finish-results.jpg", "query": "" }
+  {
+    "name": "01-title.jpg",
+    "query": ""
+  },
+  {
+    "name": "02-countdown-grid.jpg",
+    "query": ""
+  },
+  {
+    "name": "03-drift-action.jpg",
+    "query": ""
+  },
+  {
+    "name": "04-finish-results.jpg",
+    "query": ""
+  }
 ]
